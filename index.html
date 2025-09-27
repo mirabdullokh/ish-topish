@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobHub Uzbekistan - Поиск работы в Узбекистане</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/animations.css">
+</head>
+<body>
+     Header 
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav-brand">
+                <h2>JobHub</h2>
+            </div>
+            <div class="nav-links">
+                <a href="jobs.html">Вакансии</a>
+                <a href="companies.html">Компании</a>
+                <a href="resumes.html">Резюме</a>
+                <a href="about.html">О нас</a>
+            </div>
+            <div class="nav-auth">
+                <a href="login.html" class="btn-secondary">Войти</a>
+                <a href="register.html" class="btn-primary">Регистрация</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+     Hero Section 
+    <section class="hero parallax-container">
+        <div class="parallax-bg"></div>
+        <div class="hero-content container">
+            <div class="hero-text fade-in">
+                <h1>Найдите работу мечты в Узбекистане</h1>
+                <p>Более 10,000 вакансий от ведущих компаний. Начните карьеру уже сегодня!</p>
+            </div>
+            
+            <div class="search-widget fade-in-delay">
+                <form class="search-form" id="searchForm">
+                    <div class="search-inputs">
+                        <input type="text" placeholder="Должность или ключевые слова" id="searchQuery">
+                        <select id="searchLocation">
+                            <option value="">Выберите город</option>
+                            <option value="tashkent">Ташкент</option>
+                            <option value="samarkand">Самарканд</option>
+                            <option value="bukhara">Бухара</option>
+                            <option value="andijan">Андижан</option>
+                            <option value="namangan">Наманган</option>
+                        </select>
+                        <select id="searchCategory">
+                            <option value="">Все категории</option>
+                            <option value="it">IT и разработка</option>
+                            <option value="sales">Продажи и маркетинг</option>
+                            <option value="finance">Финансы и банки</option>
+                            <option value="education">Образование</option>
+                            <option value="healthcare">Медицина</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-primary search-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M21 21L16.514 16.506L21 21ZM19 10.5C19 15.194 15.194 19 10.5 19C5.806 19 2 15.194 2 10.5C2 5.806 5.806 2 10.5 2C15.194 2 19 5.806 19 10.5Z" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        Найти работу
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+     Stats Section 
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item fade-in-up">
+                    <div class="stat-number" data-count="10000">0</div>
+                    <div class="stat-label">Активных вакансий</div>
+                </div>
+                <div class="stat-item fade-in-up">
+                    <div class="stat-number" data-count="5000">0</div>
+                    <div class="stat-label">Компаний</div>
+                </div>
+                <div class="stat-item fade-in-up">
+                    <div class="stat-number" data-count="50000">0</div>
+                    <div class="stat-label">Соискателей</div>
+                </div>
+                <div class="stat-item fade-in-up">
+                    <div class="stat-number" data-count="1000">0</div>
+                    <div class="stat-label">Успешных трудоустройств</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     Popular Categories 
+    <section class="categories-section">
+        <div class="container">
+            <h2 class="section-title">Популярные категории</h2>
+            <div class="categories-grid">
+                <a href="jobs.html?category=it" class="category-card fade-in-up">
+                    <div class="category-icon">💻</div>
+                    <h3>IT и разработка</h3>
+                    <p>2,500+ вакансий</p>
+                </a>
+                <a href="jobs.html?category=sales" class="category-card fade-in-up">
+                    <div class="category-icon">📈</div>
+                    <h3>Продажи и маркетинг</h3>
+                    <p>1,800+ вакансий</p>
+                </a>
+                <a href="jobs.html?category=finance" class="category-card fade-in-up">
+                    <div class="category-icon">💰</div>
+                    <h3>Финансы и банки</h3>
+                    <p>1,200+ вакансий</p>
+                </a>
+                <a href="jobs.html?category=education" class="category-card fade-in-up">
+                    <div class="category-icon">🎓</div>
+                    <h3>Образование</h3>
+                    <p>900+ вакансий</p>
+                </a>
+                <a href="jobs.html?category=healthcare" class="category-card fade-in-up">
+                    <div class="category-icon">🏥</div>
+                    <h3>Медицина</h3>
+                    <p>700+ вакансий</p>
+                </a>
+                <a href="jobs.html?category=construction" class="category-card fade-in-up">
+                    <div class="category-icon">🏗️</div>
+                    <h3>Строительство</h3>
+                    <p>600+ вакансий</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+     Top Employers 
+    <section class="employers-section">
+        <div class="container">
+            <h2 class="section-title">Топ работодатели</h2>
+            <div class="employers-grid">
+                <div class="employer-card fade-in-up">
+                    <div class="employer-logo">UZ</div>
+                    <h3>Uzcard</h3>
+                    <p>Финансовые услуги</p>
+                    <span class="job-count">45 вакансий</span>
+                </div>
+                <div class="employer-card fade-in-up">
+                    <div class="employer-logo">EP</div>
+                    <h3>EPAM Uzbekistan</h3>
+                    <p>IT и разработка</p>
+                    <span class="job-count">32 вакансии</span>
+                </div>
+                <div class="employer-card fade-in-up">
+                    <div class="employer-logo">UB</div>
+                    <h3>UzbekTelecom</h3>
+                    <p>Телекоммуникации</p>
+                    <span class="job-count">28 вакансий</span>
+                </div>
+                <div class="employer-card fade-in-up">
+                    <div class="employer-logo">NB</div>
+                    <h3>NBU Bank</h3>
+                    <p>Банковские услуги</p>
+                    <span class="job-count">25 вакансий</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     Testimonials 
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title">Отзывы пользователей</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card fade-in-up">
+                    <div class="testimonial-content">
+                        <p>"Благодаря JobHub я нашел работу мечты в IT сфере всего за 2 недели!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">АС</div>
+                        <div class="author-info">
+                            <h4>Алишер Салимов</h4>
+                            <span>Frontend разработчик</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card fade-in-up">
+                    <div class="testimonial-content">
+                        <p>"Отличная платформа для поиска квалифицированных кандидатов. Рекомендую!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">МК</div>
+                        <div class="author-info">
+                            <h4>Мадина Каримова</h4>
+                            <span>HR менеджер</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card fade-in-up">
+                    <div class="testimonial-content">
+                        <p>"Удобный интерфейс и множество вакансий. Нашла работу за месяц!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">ДР</div>
+                        <div class="author-info">
+                            <h4>Дилноза Рахимова</h4>
+                            <span>Маркетолог</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     CTA Section 
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Готовы начать карьеру?</h2>
+                <p>Присоединяйтесь к тысячам успешных профессионалов</p>
+                <div class="cta-buttons">
+                    <a href="register.html" class="btn-primary">Найти работу</a>
+                    <a href="register.html?type=employer" class="btn-secondary">Разместить вакансию</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     Footer 
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>JobHub</h3>
+                    <p>Ведущая платформа поиска работы в Узбекистане</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Для соискателей</h4>
+                    <ul>
+                        <li><a href="jobs.html">Поиск вакансий</a></li>
+                        <li><a href="companies.html">Компании</a></li>
+                        <li><a href="register.html">Создать резюме</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Для работодателей</h4>
+                    <ul>
+                        <li><a href="register.html?type=employer">Разместить вакансию</a></li>
+                        <li><a href="resumes.html">База резюме</a></li>
+                        <li><a href="pricing.html">Тарифы</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Поддержка</h4>
+                    <ul>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                        <li><a href="#help">Помощь</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 JobHub Uzbekistan. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/animations.js"></script>
+</body>
+</html>
